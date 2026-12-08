@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.firmy/mcp",
+  "title": "firmy.ai: Polish company and person registers (KRS, CEIDG) for AI agents",
+  "description": "Polish companies and people: KRS, CEIDG, financials, boards, VAT, sanctions. Free, no API key.",
+  "version": "1.0.0",
+  "websiteUrl": "https://firmy.ai/mcp",
+  "repository": {
+    "url": "https://github.com/mjaskolski/firmy-ai-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://firmy.ai/favicon-512x512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    },
+    {
+      "src": "https://firmy.ai/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://firmy.ai/mcp"
+    }
+  ]
+}
