@@ -1,5 +1,7 @@
 # firmy.ai MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mjaskolski-firmy-ai-mcp-004bef04/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mjaskolski-firmy-ai-mcp-004bef04)
+
 Polish company and corporate-officer registers, as tools your AI agent can call directly.
 
 Query over 2.4M Polish entities across KRS, CEIDG, the Ministry of Finance VAT white list, EU VIES, KRZ insolvency notices, KNF public warnings, EU/MSWiA sanctions lists, BZP/TED public procurement awards, GPW/NewConnect listings, and financial statements — directly from Claude, ChatGPT, Cursor, Codex, or any Streamable HTTP MCP client. **Read-only, free, no account, no API key.**
